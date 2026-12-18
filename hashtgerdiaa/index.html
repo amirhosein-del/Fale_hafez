@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102b2a">
+<meta name="description" content="هشتگردیا؛ راهنمای شهر، سرگرمی، خبرها و کسب‌وکارهای هشتگرد و مهستان">
+<title>هشتگردیا | شهر ما، قصه‌های ما</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
+:root{--ink:#172c2b;--green:#153c37;--mint:#dceee4;--gold:#d9ad62;--paper:#f7f5ef;--muted:#687674;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Vazirmatn,Tahoma,sans-serif}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+.top{background:#102b2a;color:#fff;padding:12px 5vw;display:flex;justify-content:space-between;align-items:center;font-size:12px}.top b{color:#edc77f;letter-spacing:.3px}
+header{padding:18px 5vw;display:flex;align-items:center;justify-content:space-between;gap:18px;background:#fff;position:sticky;top:0;z-index:5;box-shadow:0 4px 18px #132d2910}
+.brand{display:flex;align-items:center;gap:11px}.mark{width:47px;height:47px;border-radius:16px;background:linear-gradient(145deg,#e7c17d,#a97837);display:grid;place-items:center;color:#16342f;font-size:25px;font-weight:900;box-shadow:0 5px 14px #b58c4c40}.brand strong{font-size:22px;font-weight:900}.brand small{display:block;color:var(--muted);font-size:10px;margin-top:-3px}
+nav{display:flex;gap:23px;font-size:13px;color:#52615e}nav a:hover{color:#a87938}
+.hero{margin:22px auto 0;width:90%;max-width:1200px;min-height:390px;border-radius:30px;overflow:hidden;position:relative;background:radial-gradient(ellipse at 15% 85%,#477b67 0,transparent 38%),linear-gradient(115deg,#173b35,#244d43 58%,#9a7748);color:white;display:flex;align-items:center;padding:55px 7%;isolation:isolate}
+.hero:before{content:"";position:absolute;z-index:-1;inset:0;background:repeating-linear-gradient(130deg,transparent 0 48px,#ffffff09 49px 50px);mask-image:linear-gradient(90deg,#000,transparent)}
+.hero:after{content:"ه";position:absolute;left:5%;bottom:-130px;font-size:470px;line-height:1;color:#ffffff0b;font-weight:900;z-index:-1}
+.hero-content{max-width:570px}.eyebrow{color:#f1cc8b;font-size:12px;font-weight:700;letter-spacing:1px}.hero h1{font-size:clamp(35px,6vw,65px);line-height:1.35;margin:12px 0;font-weight:900}.hero h1 span{color:#f0c981}.hero p{color:#e2e9e3;line-height:2;font-size:15px;max-width:490px;margin:0 0 25px}
+.actions{display:flex;gap:11px;flex-wrap:wrap}.btn{border:0;border-radius:13px;padding:12px 20px;font-weight:700;font-size:13px}.primary{background:#e7bf78;color:#1a342f}.ghost{background:#ffffff18;color:#fff;border:1px solid #ffffff55}
+.wrap{width:90%;max-width:1200px;margin:56px auto}.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:22px}.section-head h2{font-size:25px;margin:0;font-weight:900}.section-head p{margin:5px 0 0;color:var(--muted);font-size:12px}.tag{color:#98703b;background:#f0e5d2;padding:7px 12px;border-radius:30px;font-size:11px;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.card{background:#fff;border:1px solid #ece9e0;border-radius:20px;padding:20px;min-height:160px;transition:.2s;box-shadow:0 8px 25px #1b342908}.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px #1b342912}.icon{width:46px;height:46px;border-radius:15px;background:var(--mint);display:grid;place-items:center;font-size:23px;margin-bottom:14px}.card h3{font-size:15px;margin:0 0 6px}.card p{font-size:11px;color:var(--muted);line-height:1.9;margin:0}.card .soon{display:inline-block;margin-top:12px;color:#9b733e;font-size:10px;font-weight:700}
+.feature{background:#e9eee6;border-radius:26px;padding:30px;display:grid;grid-template-columns:1.2fr 1fr;gap:25px;align-items:center}.feature h2{font-size:25px;margin:0 0 10px}.feature p{color:#5f7068;font-size:13px;line-height:2}.feature-box{background:linear-gradient(145deg,#244c42,#142f2c);color:white;border-radius:20px;padding:24px;min-height:160px;display:flex;flex-direction:column;justify-content:space-between}.feature-box strong{font-size:21px}.feature-box span{font-size:12px;color:#e7c787}
+.poll{background:#fff;border-radius:24px;padding:25px;border:1px solid #ece9e0}.poll h3{margin:0 0 5px;font-size:19px}.poll>p{color:var(--muted);font-size:12px;margin:0 0 17px}.choices{display:flex;gap:10px;flex-wrap:wrap}.choice{background:#f4f3ed;border:1px solid #e7e3d8;padding:10px 17px;border-radius:12px;color:#30433e;font-size:12px}.choice:hover,.choice.selected{background:#dceee4;border-color:#8eb39e}.result{font-size:12px;color:#527260;margin-top:15px;min-height:20px}
+footer{background:#102b2a;color:#fff;padding:35px 5vw;margin-top:60px;display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}footer strong{font-size:20px}footer p{color:#c2d0c8;font-size:11px;margin:6px 0 0}.foot-note{color:#e6c17e;font-size:11px}
+.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);background:#173b35;color:#fff;padding:12px 18px;border-radius:12px;font-size:12px;opacity:0;pointer-events:none;transition:.25s;z-index:10;box-shadow:0 8px 25px #0002}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:850px){nav{gap:12px;font-size:11px}.grid{grid-template-columns:repeat(2,1fr)}.hero{min-height:350px}.feature{grid-template-columns:1fr}}
+@media(max-width:560px){.top{font-size:10px}header{padding:13px 5vw}nav{display:none}.brand strong{font-size:19px}.hero{width:92%;padding:36px 7%;min-height:370px;border-radius:23px}.hero p{font-size:13px}.wrap{width:92%;margin:42px auto}.section-head h2{font-size:21px}.grid{gap:10px}.card{padding:15px;min-height:155px}.feature{padding:21px}.section-head{align-items:start;flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="top"><span>پایگاه شهری هشتگرد و مهستان</span><b>شهر ما، قصه‌های ما ✦</b></div>
+<header>
+ <a class="brand" href="#"><span class="mark">هـ</span><span><strong>هشتگردیا</strong><small>همراه شهر، از دل شهر</small></span></a>
+ <nav><a href="#sections">بخش‌های هشتگردیا</a><a href="#city">گشت‌وگذار شهری</a><a href="#fun">تعامل و سرگرمی</a></nav>
+</header>
+<main>
+<section class="hero">
+ <div class="hero-content">
+  <div class="eyebrow">HASHTGERDIAA · LOCAL LIFE</div>
+  <h1>هشتگرد؛<br><span>قصه‌ای برای همه</span></h1>
+  <p>از اتفاق‌های روز شهر تا جاهایی که دوستشان داریم؛ اینجا قرار است هشتگرد را با نگاه خودِ مردمش بشناسیم.</p>
+  <div class="actions"><a class="btn primary" href="#sections">ورود به دنیای هشتگردیا</a><a class="btn ghost" href="#fun">یه سرگرمی دارم!</a></div>
+ </div>
+</section>
+
+<section class="wrap" id="sections">
+ <div class="section-head"><div><h2>از کجا شروع کنیم؟</h2><p>بخش‌های اصلی هشتگردیا؛ به‌مرور با محتوای واقعی شهر کامل می‌شوند.</p></div><span class="tag">نسخه آغازین</span></div>
+ <div class="grid">
+  <a class="card" href="#city"><div class="icon">📍</div><h3>هشتگردگردی</h3><p>میدان‌ها، بازارها، محله‌ها و دیدنی‌های شهر.</p><span class="soon">در حال تکمیل ←</span></a>
+  <a class="card" href="#news"><div class="icon">📰</div><h3>خبرهای شهر</h3><p>خبرها و اطلاعیه‌های مهم هشتگرد و اطراف.</p><span class="soon">به‌زودی ←</span></a>
+  <a class="card" href="#business"><div class="icon">🛍️</div><h3>بازار و کسب‌وکار</h3><p>معرفی فروشگاه‌ها، خدمات و کسب‌وکارهای محلی.</p><span class="soon">به‌زودی ←</span></a>
+  <a class="card" href="#fun"><div class="icon">🎯</div><h3>بازی و سرگرمی</h3><p>نظرسنجی، چالش و انتخاب‌های جالب مخصوص مردم شهر.</p><span class="soon">همین‌جا امتحان کن ←</span></a>
+ </div>
+</section>
+
+<section class="wrap" id="city">
+ <div class="feature">
+  <div><span class="tag">گوشه‌ای از شهر ما</span><h2>شهر را از نزدیک ببینیم</h2><p>قرار است مکان‌ها با عکس‌های واقعی و اطلاعات دقیق معرفی شوند؛ نه تصویرهای ساختگی. عکس‌های بازار روز بعثت و دیگر نقاط شهر در مرحله بعد به این بخش اضافه می‌شوند.</p></div>
+  <div class="feature-box"><span>پرونده تصویری شهر</span><strong>هشتگرد، از نگاه مردم</strong><span>📷 عکس‌های واقعی؛ به‌زودی</span></div>
+ </div>
+</section>
+
+<section class="wrap" id="fun">
+ <div class="section-head"><div><h2>هشتگردیا از تو می‌پرسه!</h2><p>اولین نظرسنجی کوچک؛ انتخابت رو ثبت کن.</p></div><span class="tag">تعامل مردمی</span></div>
+ <div class="poll"><h3>برای گشت‌وگذار، کدوم رو انتخاب می‌کنی؟</h3><p>اول دوست داری کدوم جای شهر رو بیشتر بشناسیم؟</p>
+  <div class="choices"><button class="choice" data-v="بازارها و مراکز خرید">🛍️ بازارها و مراکز خرید</button><button class="choice" data-v="محله‌های قدیمی">🏘️ محله‌های قدیمی</button><button class="choice" data-v="پارک‌ها و فضاهای سبز">🌳 پارک‌ها و فضاهای سبز</button><button class="choice" data-v="جاهای دیدنی اطراف">⛰️ جاهای دیدنی اطراف</button></div>
+  <div class="result" id="result" aria-live="polite">یکی رو انتخاب کن؛ نظرت در همین صفحه نمایش داده می‌شه.</div>
+ </div>
+</section>
+
+<section class="wrap" id="news">
+ <div class="section-head"><div><h2>خبرهای هشتگرد</h2><p>خبر تأییدنشده منتشر نمی‌کنیم؛ این بخش پس از آماده‌شدن محتوای خبری فعال می‌شود.</p></div></div>
+ <div class="card"><div class="icon">🔔</div><h3>به‌زودی در هشتگردیا</h3><p>اطلاعیه‌ها و خبرهای محلی با ذکر منبع و زمان انتشار.</p></div>
+</section>
+<section class="wrap" id="business">
+ <div class="section-head"><div><h2>کسب‌وکارهای شهر</h2><p>معرفی منصفانه و کاربردی فروشگاه‌ها و خدمات محلی.</p></div></div>
+ <div class="card"><div class="icon">🤝</div><h3>جای کسب‌وکارهای هشتگرد اینجاست</h3><p>اطلاعات این بخش پس از دریافت و بررسی مشخصات کسب‌وکارها اضافه می‌شود.</p></div>
+</section>
+</main>
+<footer><div><strong>هشتگردیا</strong><p>روایت زندگی، آدم‌ها و جاهای شهر ما.</p></div><div class="foot-note">ساخته‌شده برای مردم هشتگرد و مهستان ✦</div></footer>
+<div class="toast" id="toast"></div>
+<script>
+document.querySelectorAll('.choice').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('.choice').forEach(x=>x.classList.remove('selected'));
+ b.classList.add('selected');
+ document.getElementById('result').textContent='انتخاب تو: «'+b.dataset.v+'» 🌿 (در این نسخه آزمایشی فقط روی همین گوشی نمایش داده می‌شود.)';
+}));
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>{const t=document.getElementById('toast');t.textContent='داریم هشتگردیا رو قدم‌به‌قدم کامل می‌کنیم 🌱';t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1800)}));
+</script>
+</body>
+</html>

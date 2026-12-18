@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#173b35">
+<title>هشتگردیا | بخش‌های شهر</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
+:root{--g:#173b35;--gold:#d9b574;--paper:#f7f6f1;--muted:#78827c}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:#20332f;font-family:Vazirmatn,Tahoma,sans-serif}
+header{height:66px;background:white;display:flex;align-items:center;justify-content:space-between;padding:0 5%;box-shadow:0 2px 15px #183b3508}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:inherit;font-weight:900}.logo{width:38px;height:38px;border-radius:12px;background:linear-gradient(145deg,#e9cb91,#b48648);display:grid;place-items:center;color:var(--g);font-size:22px}
+.back{color:var(--g);text-decoration:none;font-size:12px;font-weight:700;background:#eef1eb;padding:9px 13px;border-radius:10px}
+main{width:91%;max-width:850px;margin:22px auto}.cover{background:linear-gradient(120deg,#173b35,#456c56);color:white;border-radius:22px;padding:25px 22px;position:relative;overflow:hidden}
+.cover:after{content:'هـ';position:absolute;left:15px;bottom:-55px;font-size:190px;color:#ffffff0b;font-weight:900}
+.kicker{font-size:10px;color:#edcb8e;font-weight:700}.cover h1{font-size:27px;margin:7px 0}.cover p{font-size:12px;line-height:2;color:#e3eae4;margin:0;max-width:560px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:11px;margin-top:15px}
+.card{background:white;border:1px solid #eeece5;border-radius:16px;padding:16px;min-height:105px}.card .icon{font-size:23px}.card b{display:block;font-size:13px;margin:5px 0}.card p{font-size:10px;line-height:1.8;color:var(--muted);margin:0}
+.note{margin-top:14px;padding:14px 16px;background:#fff8e9;border:1px solid #f0e4c9;border-radius:14px;font-size:11px;line-height:2;color:#6d5a39}
+footer{text-align:center;color:var(--muted);font-size:10px;padding:25px}
+@media(max-width:390px){.grid{gap:8px}.card{padding:12px}.cover h1{font-size:23px}}
+</style></head><body>
+<header><a class="brand" href="./"><span class="logo">هـ</span>هشتگردیا</a><a class="back" href="./">← صفحه اصلی</a></header>
+<main><section class="cover"><div class="kicker">HASHTGERDIAA · DISCOVER</div><h1 id="title">هشتگردگردی</h1><p id="intro">شهر را از نزدیک‌تر بشناسیم؛ کوچه‌ها، میدان‌ها، بازارها و جاهایی که قصه دارند.</p></section>
+<section class="grid" id="cards"></section><div class="note" id="note">📷 عکس‌های واقعی مکان‌ها به‌تدریج اضافه می‌شوند.</div></main>
+<footer>هشتگردیا · شهر ما، قصه‌های ما ✦</footer>
+<script>
+const data={
+city:{title:'هشتگردگردی',intro:'از میدان‌ها و محله‌های قدیمی تا بازارها و دیدنی‌های شهر؛ هشتگرد را با عکس‌های واقعی کشف کنیم.',note:'📷 این بخش با عکس‌های واقعی که ارسال می‌کنی کامل می‌شود؛ فعلاً هیچ تصویر ساختگی به‌جای مکان‌های شهر قرار نمی‌دهیم.',cards:[['🏛️','میدان‌ها و نشانه‌های شهر','مکان‌های شناخته‌شده و خاطره‌انگیز هشتگرد.'],['🧱','محله‌های قدیمی','کوچه‌ها، خانه‌ها و روایت قدیمی‌های شهر.'],['🛍️','بازارها و مراکز خرید','از بازار روز بعثت تا راسته‌های خرید.'],['🌳','پارک‌ها و فضای سبز','جاهایی برای قدم‌زدن و نفس تازه‌کردن.']]},
+news:{title:'خبرهای شهر',intro:'خبرها و اطلاعیه‌های مهم هشتگرد و اطراف، کوتاه و روشن.',note:'🔔 خبرها پیش از انتشار باید از منبع معتبر بررسی شوند.',cards:[['📰','تازه‌های هشتگرد','خبرهای مهم محلی.'],['📢','اطلاعیه‌های شهری','اطلاع‌رسانی خدمات و تغییرات.'],['🚧','رفت‌وآمد و پروژه‌ها','وضعیت راه‌ها و پروژه‌های عمرانی.'],['🏅','اتفاق‌های خوب شهر','موفقیت‌ها و رویدادهای مردم شهر.']]},
+market:{title:'بازار شهر',intro:'کسب‌وکارهای محلی را پیدا کن و با فروشگاه‌های شهر آشنا شو.',note:'🤝 معرفی کسب‌وکارها پس از دریافت اطلاعات و تأیید صاحبان آن‌ها انجام می‌شود.',cards:[['🛒','فروشگاه‌ها','خرید روزمره و فروشگاه‌های محلی.'],['🍽️','غذا و خوراکی','رستوران‌ها، کافه‌ها و خوراکی‌های شهر.'],['🔧','خدمات فنی','تعمیرکارها و خدمات موردنیاز خانه.'],['💇','زیبایی و سلامت','خدمات شخصی و مراقبتی.']]},
+fun:{title:'سرگرمی و تعامل',intro:'اینجا انتخاب با توست؛ در نظرسنجی‌ها شرکت کن و سرگرمی‌های مخصوص هشتگردیا را تجربه کن.',note:'🌱 قابلیت‌های تعاملی در نسخه‌های بعدی به‌تدریج فعال می‌شوند.',cards:[['🎯','نظرسنجی‌های شهر','درباره موضوعات شهر رأی بده.'],['🧩','چیستان و چالش','دانستنی‌ها و چالش‌های کوتاه.'],['📸','عکس شهروندی','عکس‌های دیدنی خودت از شهر را بفرست.'],['✨','فال و سرگرمی','بخش‌های سرگرم‌کننده مخصوص هشتگردیا.']]}
+};
+const key=new URLSearchParams(location.search).get('view')||'city',d=data[key]||data.city;
+document.title='هشتگردیا | '+d.title;document.getElementById('title').textContent=d.title;document.getElementById('intro').textContent=d.intro;document.getElementById('note').textContent=d.note;
+document.getElementById('cards').innerHTML=d.cards.map(c=>'<article class="card"><span class="icon">'+c[0]+'</span><b>'+c[1]+'</b><p>'+c[2]+'</p></article>').join('');
+</script></body></html>
